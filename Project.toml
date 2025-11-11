@@ -1,0 +1,17 @@
+name = "Nb"
+uuid = "c573ec29-d0b6-43f6-a5db-c0728053c715"
+version = "0.1.0"
+authors = ["ken-morel <engonken8@gmail.com>"]
+
+[deps]
+FileIO = "5789e2e9-d7fb-5bc7-8068-2c6fae9b9549"
+Gtak = "9deccea8-f743-493b-a773-936bee031b92"
+Images = "916415d5-f1e6-5110-898d-aaa5f9f070e0"
+JSON3 = "0f8b85d8-7281-11e9-16c2-39a750bddbf1"
+Makie = "ee78f7c6-11fb-53f2-987a-cfe4a2b5a57a"
+
+[compat]
+FileIO = "1.17.1"
+Images = "0.26.2"
+JSON3 = "1.14.3"
+Makie = "0.24.6"
